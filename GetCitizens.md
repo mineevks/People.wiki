@@ -68,6 +68,6 @@
 ### Description:
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
-| code  | Тип ошибки. в данным случае BadRequest | yes |
+| code  | Тип ошибки. (В данным случае BadRequest) | yes |
 | desc  | Описание ошибки (В данным случае проблема с критериями поиска searchRequest) | yes |
 
