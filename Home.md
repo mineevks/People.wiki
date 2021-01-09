@@ -12,8 +12,8 @@ Welcome to the People wiki!
 
 * [AddCitizen](https://github.com/mineevks/People/wiki/AddCitizen)
 * [UpdateCitizen](https://github.com/mineevks/People/wiki/UpdateCitizen)
+* [DeleteCitizen](https://github.com/mineevks/People/wiki/DeleteCitizen)
 
-## DeleteCitizen
 
 ## GetCitizens
 
