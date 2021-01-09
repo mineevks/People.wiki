@@ -37,9 +37,25 @@
 }
 ```
 
-
 ### Description:
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
 | guid  | идентификатор гражданина внутри бд | yes |
+
+
+### Error Response body example:
+```
+{
+    "error": {
+        "code": "BadRequest",
+        "desc": "ModelState.Keys: $.citizen.dateOfBirth"
+    }
+}
+```
+
+### Description:
+| Field      | Description |Required |
+| ----------- | ----------- | ----------- |
+| code  | Тип ошибки. в данным случае BadRequest | yes |
+| desc  | Описание ошибки. в данным случае проблема с полем dateOfBirth | yes |
 
