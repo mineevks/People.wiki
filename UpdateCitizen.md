@@ -8,9 +8,9 @@
 {
   "citizen": {
     "guid": "57156f6d-0904-4da4-03c8-08d8b4a0b816",
-    "name": "haha",
-    "surname": "haha",
-    "patronymic": "haha",
+    "name": "Name",
+    "surname": "Surname",
+    "patronymic": "Patronymic",
     "snils": "737 309 544 15",
     "inn": "771305227033",
     "dateOfBirth": "2021-01-06",
