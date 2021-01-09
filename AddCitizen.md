@@ -7,9 +7,9 @@
 ```
 {
   "citizen": {
-    "name": "string",
-    "surname": "string",
-    "patronymic": "string",
+    "name": "Name",
+    "surname": "Surname",
+    "patronymic": "Patronymic",
     "snils": "737 309 544 15",
     "inn": "771305227033",
     "dateOfBirth": "2021-01-06",
