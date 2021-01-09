@@ -19,6 +19,10 @@ Request body:
 `}`
 
 Description:
+| Field      | Description |
+| ----------- | ----------- |
+| name      | Имя       |
+| surname | Фамилия        |
 
 
 Response body:
