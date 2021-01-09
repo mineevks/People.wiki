@@ -21,9 +21,9 @@
 ### Description:
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
-| name | Имя | yes |
-| surname | Фамилия | yes |
-| patronymic | Отчество | yes |
+| name | Имя, 30 символов | yes |
+| surname | Фамилия, 30 символов | yes |
+| patronymic | Отчество, 30 символов | yes |
 | snils | СНИЛС | no |
 | inn | ИНН | no |
 | dateOfBirth | Дата рождения | yes |
