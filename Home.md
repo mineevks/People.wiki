@@ -1,22 +1,23 @@
 Welcome to the People wiki!
 
+База данных россиян.
+Технологии:
+.Net Core 5.0, MS SQL Server.
+
+# Методы:
+
+## AddCitizen
 
 
-Методы:
+## UpdateCitizen
 
-AddCitizen
+## DeleteCitizen
 
+## GetCitizens
 
+## ImportCsv
 
-UpdateCitizen
+## ExportCsv
 
-DeleteCitizen
-
-GetCitizens
-
-ImportCsv
-
-ExportCsv
-
-GenerateCitizens
+## GenerateCitizens
 
