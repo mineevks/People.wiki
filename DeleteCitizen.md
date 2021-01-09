@@ -29,7 +29,7 @@
 {
     "error": {
         "code": "BadRequest",
-        "desc": "Citizen guid not found"
+        "desc": "Citizen's guid not found"
     }
 }
 ```
