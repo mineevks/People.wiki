@@ -6,17 +6,19 @@
 /api/Citizens/AddCitizen
 
 ### Request body:
-`{`
-  `"citizen": {`
-    `"name": "string",`
-    `"surname": "string",`
-    `"patronymic": "string",`
-    `"snils": "737 309 544 15",`
-    `"inn": "771305227033",`
-    `"dateOfBirth": "2021-01-06",`
-    `"dateOfDeath": "2021-01-06"`
-  `}`
-`}`
+```
+{
+  "citizen": {
+    "name": "string",
+    "surname": "string",
+    "patronymic": "string",
+    "snils": "737 309 544 15",
+    "inn": "771305227033",
+    "dateOfBirth": "2021-01-06",
+    "dateOfDeath": "2021-01-06"
+  }
+}
+```
 
 ### Description:
 | Field      | Description |Required |
