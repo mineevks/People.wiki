@@ -10,10 +10,8 @@ Welcome to the People wiki!
 
 # Методы:
 
-## AddCitizen
-
-
-## UpdateCitizen
+[AddCitizen](https://github.com/mineevks/People/wiki/AddCitizen)
+[UpdateCitizen](https://github.com/mineevks/People/wiki/UpdateCitizen)
 
 ## DeleteCitizen
 
