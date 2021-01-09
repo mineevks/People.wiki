@@ -14,12 +14,8 @@ Welcome to the People wiki!
 * [UpdateCitizen](https://github.com/mineevks/People/wiki/UpdateCitizen)
 * [DeleteCitizen](https://github.com/mineevks/People/wiki/DeleteCitizen)
 * [GetCitizens](https://github.com/mineevks/People/wiki/GetCitizens)
-
+* [GenerateCitizens](https://github.com/mineevks/People/wiki/GenerateCitizens)
 
 
 ## ImportCsv
-
 ## ExportCsv
-
-## GenerateCitizens
-
