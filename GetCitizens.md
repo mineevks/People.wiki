@@ -8,9 +8,9 @@
 {
   "searchRequest": {
     "guid": "83cc9bb6-c469-40b7-cf7b-08d8b4a03f6b",
-    "name": "stringstringstringstr",
-    "surname": "stringstringst",
-    "patronymic": "string",
+    "name": "Name",
+    "surname": "Surname",
+    "patronymic": "Patronymic",
     "snils": "737 309 544 15",
     "inn": "771305227033",
     "dateOfBirthStart": "2020-01-06",
