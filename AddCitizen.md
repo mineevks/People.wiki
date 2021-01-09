@@ -1,6 +1,4 @@
-# AddCitizen
-
-Добавлять нового гражданина
+Метод позволяет добавлять нового гражданина в бд.
 
 ### Request url:
 /api/Citizens/AddCitizen
