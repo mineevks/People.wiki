@@ -2,10 +2,10 @@
 
 Добавлять нового гражданина
 
-Request url:
+### Request url:
 /api/Citizens/AddCitizen
 
-Request body:
+### Request body:
 `{`
   `"citizen": {`
     `"name": "string",`
@@ -18,7 +18,7 @@ Request body:
   `}`
 `}`
 
-Description:
+### Description:
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
 | name | Имя | yes |
@@ -30,13 +30,13 @@ Description:
 | dateOfDeath | Дата смерти | no |
 
 
-Response body:
+### Response body:
 `{`
     `"guid": "39b022ca-6c43-414a-57d7-08d8b48f6a2f"`
 `}`
 
 
-Description:
+### Description:
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
 | guid  | идентификатор гражданина внутри бд | yes |
