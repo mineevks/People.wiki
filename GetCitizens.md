@@ -6,15 +6,17 @@
 ### Request body:
 ```
 {
-  "citizen": {
-    "guid": "57156f6d-0904-4da4-03c8-08d8b4a0b816",
-    "name": "haha",
-    "surname": "haha",
-    "patronymic": "haha",
+  "searchRequest": {
+    "guid": "83cc9bb6-c469-40b7-cf7b-08d8b4a03f6b",
+    "name": "stringstringstringstr",
+    "surname": "stringstringst",
+    "patronymic": "string",
     "snils": "737 309 544 15",
     "inn": "771305227033",
-    "dateOfBirth": "2021-01-06",
-    "dateOfDeath": "2021-01-06"
+    "dateOfBirthStart": "2020-01-06",
+    "dateOfBirthEnd": "2022-01-06",
+    "dateOfDeathStart": "2020-01-06",
+    "dateOfDeathEnd": "2022-01-06"
   }
 }
 ```
@@ -22,19 +24,33 @@
 ### Description:
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
-| guid | Внутренний идентификатор гражданина | yes |
-| name | Имя, 30 символов | yes |
-| surname | Фамилия, 30 символов | yes |
-| patronymic | Отчество, 30 символов | yes |
+| guid | Внутренний идентификатор гражданина | no |
+| name | Имя, 30 символов | no |
+| surname | Фамилия, 30 символов | no |
+| patronymic | Отчество, 30 символов | no |
 | snils | СНИЛС | no |
 | inn | ИНН | no |
-| dateOfBirth | Дата рождения | yes |
-| dateOfDeath | Дата смерти | no |
+| dateOfBirthStart| Дата рождения от | no |
+| dateOfBirthEnd| Дата рождения до | no |
+| dateOfDeathStart | Дата смерти от| no |
+| dateOfDeathEnd | Дата смерти до| no |
 
 
 ### Response body - Success:
 ```
 {
+    "citizens": [
+        {
+            "guid": "83cc9bb6-c469-40b7-cf7b-08d8b4a03f6b",
+            "name": "Name",
+            "surname": "Surname",
+            "patronymic": "Patronymic",
+            "snils": 73730954415,
+            "inn": 771305227033,
+            "dateOfBirth": "2021-01-05",
+            "dateOfDeath": "2021-01-05"
+        }
+    ]
 }
 ```
 
@@ -44,7 +60,7 @@
 {
     "error": {
         "code": "BadRequest",
-        "desc": "ModelState.Keys: $.citizen.dateOfBirth"
+        "desc": "ModelState.Keys: $.searchRequest"
     }
 }
 ```
@@ -53,5 +69,5 @@
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
 | code  | Тип ошибки. в данным случае BadRequest | yes |
-| desc  | Описание ошибки (В данным случае проблема с полем dateOfBirth) | yes |
+| desc  | Описание ошибки (В данным случае проблема с критериями поиска searchRequest) | yes |
 
