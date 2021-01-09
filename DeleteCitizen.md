@@ -29,7 +29,7 @@
 {
     "error": {
         "code": "BadRequest",
-        "desc": "ModelState.Keys: $.citizen.guid"
+        "desc": "Citizen guid not found"
     }
 }
 ```
@@ -38,5 +38,5 @@
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
 | code  | Тип ошибки. в данным случае BadRequest | yes |
-| desc  | Описание ошибки (В данным случае проблема с полем guid) | yes |
+| desc  | Описание ошибки (В данным случае проблема с полем guid - запись не была найдена) | yes |
 
