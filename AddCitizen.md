@@ -57,5 +57,5 @@
 | Field      | Description |Required |
 | ----------- | ----------- | ----------- |
 | code  | Тип ошибки. в данным случае BadRequest | yes |
-| desc  | Описание ошибки. в данным случае проблема с полем dateOfBirth | yes |
+| desc  | Описание ошибки (В данным случае проблема с полем dateOfBirth) | yes |
 
