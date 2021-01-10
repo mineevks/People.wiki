@@ -33,6 +33,6 @@ http://localhost:5000/swagger/index.html
 
 Для демонстрации работы методов Api, доступна коллекция Postman запросов:
 https://www.getpostman.com/collections/4ea51164e2e9b61139d6
-(заменить base url на свой)
+(после импорта заменить base url api на свой)
 
 
