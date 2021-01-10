@@ -6,11 +6,11 @@
 ### Request body form-data:
 ```
 
-| KEY      | VALUE | DESCRIPTION |
+### Description:
+| Key      | Value |Description |
 | ----------- | ----------- | ----------- |
-| file  | csv-import.csv | Файл в формате csv|
+| file  | csv-import.csv | файл в формате csv |
 
-```
 
 
 ### Response body - Success:
