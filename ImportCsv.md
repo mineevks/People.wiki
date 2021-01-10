@@ -3,7 +3,10 @@
 ### Request url:
 /api/Citizens/ImportCsv
 
-### Request body form-data:
+### Request body:
+```
+form-data
+```
 
 ### Description:
 | Key      | Value |Description |
