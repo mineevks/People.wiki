@@ -16,5 +16,5 @@ Welcome to the People wiki!
 * [GetCitizens](https://github.com/mineevks/People/wiki/GetCitizens)
 * [GenerateCitizens](https://github.com/mineevks/People/wiki/GenerateCitizens)
 * [ImportCsv](https://github.com/mineevks/People/wiki/ImportCsv)
+* [ExportCsv](https://github.com/mineevks/People/wiki/ExportCsv)
 
-## ExportCsv
