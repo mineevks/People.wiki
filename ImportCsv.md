@@ -4,7 +4,6 @@
 /api/Citizens/ImportCsv
 
 ### Request body form-data:
-```
 
 ### Description:
 | Key      | Value |Description |
