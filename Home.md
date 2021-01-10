@@ -17,9 +17,14 @@ Welcome to the People wiki!
 * [GenerateCitizens](https://github.com/mineevks/People/wiki/GenerateCitizens)
 
 # Старт:
-Для тестовых целей приложение может быть запущено локально, пример:
+Для тестовых целей приложение может быть запущено локально.
+Пример, сборка:
 dotnet publish -c Release
+
+Пример, запуск:
 dotnet People.Api.dll 
 
+После запуска, приложение доступно по ip/порту:
+http://localhost:5000
 
 
