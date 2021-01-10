@@ -6,8 +6,6 @@ Welcome to the People wiki!
 
 Запросы осуществляются с помощью HTTP методом POST. Все json запросы должны быть в кодировке UTF-8. Сервер возвращает ответ с HTTP статус 200 Ok.
 
-
-
 # Методы:
 
 * [AddCitizen](https://github.com/mineevks/People/wiki/AddCitizen)
@@ -17,5 +15,11 @@ Welcome to the People wiki!
 * [ImportCsv](https://github.com/mineevks/People/wiki/ImportCsv)
 * [ExportCsv](https://github.com/mineevks/People/wiki/ExportCsv)
 * [GenerateCitizens](https://github.com/mineevks/People/wiki/GenerateCitizens)
+
+# Старт:
+Для тестовых целей приложение может быть запущено локально, пример:
+dotnet publish -c Release
+dotnet People.Api.dll 
+
 
 
