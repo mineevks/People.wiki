@@ -18,6 +18,7 @@ Welcome to the People wiki!
 
 # Старт:
 Для тестовых целей приложение может быть запущено локально.
+
 Пример, сборка:
 dotnet publish -c Release
 
@@ -27,7 +28,7 @@ dotnet People.Api.dll
 После запуска, приложение доступно по ip/порту:
 http://localhost:5000
 
-Swagger доступен:
+Swagger доступен по ссылке:
 http://localhost:5000/swagger/index.html
 (при запуске приложения из виртуальной папки путь к "/swagger/v1/swagger.json" надо настроить в Startup.cs)
 
