@@ -19,6 +19,8 @@ Welcome to the People wiki!
 # Старт:
 Для тестовых целей приложение может быть запущено локально.
 
+Подключение к MS SQL настроить в файле People.Api/appsettings.json
+
 Пример, сборка:
 dotnet publish -c Release
 
